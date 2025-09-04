@@ -1,0 +1,59 @@
+.caja-grid{
+    background-color: aqua;
+    padding: 10px;
+    font-size: 30px;
+    border: 5px;
+    border-style: solid;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+.caja-grid .hijo1{
+    background-color: cornflowerblue;
+    grid-column: 1/4;
+    border: 5px;
+    
+}
+
+.caja-grid .hijo2{
+    background-color: yellow;
+    grid-column: 1/4;
+    border: 5px;
+    
+}
+
+.caja-grid .hijo3{
+    background-color: lightcoral;
+    grid-column: 1/2;
+    grid-row: 3/6;
+    border: 5px;
+   
+}  
+
+.caja-grid .hijo4{
+    background-color: blue;
+    grid-column: 2/3;
+    grid-row: 3/5;
+    border: 5px;
+   
+}
+
+.caja-grid .hijo5{
+    background-color: green;
+    grid-column: 2/4;
+    grid-row: 5/6;
+    border: 5px;
+    
+}
+
+.caja-grid .hijo6{
+    background-color: coral;
+    border: 5px;
+  
+}
+
+.caja-grid .hijo7{
+    background-color: grey;
+    border: 5px;
+    
+}
